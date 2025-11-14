@@ -1,0 +1,3 @@
+# Bedrocktest
+To check performance of various models in bedrock
+Models- haiku, sonnet, claude, gpt4.0...........
